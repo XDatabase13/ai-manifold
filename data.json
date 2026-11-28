@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema_version": "1.0",
-    "generated_at": "2026-11-28T07:30:48+09:00",
+    "generated_at": "2026-11-29T07:31:00+09:00",
     "overall_status": "complete"
   },
   "stocks": {
@@ -316,7 +316,7 @@
     "6861": {
       "price": 14845.0,
       "change_pct": 3.7386,
-      "mcap_trillion": 18.0014,
+      "mcap_trillion": 18.0521,
       "date": "2026-11-27",
       "status": "ok"
     },
