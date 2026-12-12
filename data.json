@@ -1,7 +1,7 @@
 {
   "_meta": {
     "schema_version": "1.0",
-    "generated_at": "2026-12-12T07:30:52+09:00",
+    "generated_at": "2026-12-13T07:30:49+09:00",
     "overall_status": "complete"
   },
   "stocks": {
@@ -176,7 +176,7 @@
     "7741": {
       "price": 24625.0,
       "change_pct": -1.0647,
-      "mcap_trillion": 8.1664,
+      "mcap_trillion": 8.1384,
       "date": "2026-12-11",
       "status": "ok"
     },
@@ -379,7 +379,7 @@
     "6501": {
       "price": 5306.0,
       "change_pct": -5.1314,
-      "mcap_trillion": 23.5293,
+      "mcap_trillion": 23.4872,
       "date": "2026-12-11",
       "status": "ok"
     }
